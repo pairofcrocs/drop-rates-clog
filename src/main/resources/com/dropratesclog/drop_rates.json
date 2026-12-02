@@ -8492,7 +8492,7 @@
     {
       "approx": false,
       "kind": "drop",
-      "rate": "1/68,120",
+      "rate": "1/66,120",
       "sources": [
         "Ascension rocks"
       ]
@@ -25356,6 +25356,14 @@
       "rate": "Always",
       "sources": [
         "Sprite"
+      ]
+    },
+    {
+      "approx": false,
+      "kind": "drop",
+      "rate": "1/2",
+      "sources": [
+        "Ascension rocks"
       ]
     },
     {
