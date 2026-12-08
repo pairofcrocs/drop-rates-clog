@@ -24677,7 +24677,7 @@
       "kind": "drop",
       "rate": "Always",
       "sources": [
-        "Teak tree"
+        "Teak tree (Shimmering Atoll)"
       ]
     }
   ],
@@ -24737,7 +24737,7 @@
       "kind": "drop",
       "rate": "Always",
       "sources": [
-        "Teak tree"
+        "Teak tree (Shimmering Atoll)"
       ]
     }
   ],
@@ -24757,7 +24757,7 @@
       "kind": "drop",
       "rate": "Always",
       "sources": [
-        "Teak tree"
+        "Teak tree (Shimmering Atoll)"
       ]
     }
   ],
@@ -24799,7 +24799,7 @@
       "kind": "drop",
       "rate": "Always",
       "sources": [
-        "Teak tree"
+        "Teak tree (Shimmering Atoll)"
       ]
     }
   ],
@@ -24841,7 +24841,7 @@
       "kind": "drop",
       "rate": "Always",
       "sources": [
-        "Teak tree"
+        "Teak tree (Shimmering Atoll)"
       ]
     }
   ],
@@ -25871,7 +25871,7 @@
     {
       "approx": false,
       "kind": "drop",
-      "rate": "80/100",
+      "rate": "4/5",
       "sources": [
         "Chest (Prison of Ræun)"
       ]
