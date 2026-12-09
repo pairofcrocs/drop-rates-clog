@@ -25857,6 +25857,26 @@
       ]
     }
   ],
+  "35027": [
+    {
+      "approx": false,
+      "kind": "drop",
+      "rate": "1/36",
+      "sources": [
+        "Chest (Prison of Ræun)"
+      ]
+    }
+  ],
+  "35029": [
+    {
+      "approx": false,
+      "kind": "drop",
+      "rate": "1/200",
+      "sources": [
+        "Chest (Prison of Ræun)"
+      ]
+    }
+  ],
   "35031": [
     {
       "approx": false,
