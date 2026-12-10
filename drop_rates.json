@@ -20262,9 +20262,41 @@
     {
       "approx": false,
       "kind": "drop",
+      "rate": "3/1,536",
+      "sources": [
+        "The Whisperer (Awakened)"
+      ]
+    },
+    {
+      "approx": false,
+      "kind": "drop",
+      "rate": "3/2,160",
+      "sources": [
+        "Duke Sucellus (Awakened)"
+      ]
+    },
+    {
+      "approx": false,
+      "kind": "drop",
+      "rate": "3/2,304",
+      "sources": [
+        "The Leviathan (Awakened)"
+      ]
+    },
+    {
+      "approx": false,
+      "kind": "drop",
+      "rate": "3/3,264",
+      "sources": [
+        "Vardorvis (Awakened)"
+      ]
+    },
+    {
+      "approx": false,
+      "kind": "drop",
       "rate": "1/1,536",
       "sources": [
-        "The Whisperer"
+        "The Whisperer (Normal)"
       ]
     },
     {
@@ -20272,7 +20304,7 @@
       "kind": "drop",
       "rate": "1/2,160",
       "sources": [
-        "Duke Sucellus"
+        "Duke Sucellus (Normal)"
       ]
     },
     {
@@ -20280,7 +20312,7 @@
       "kind": "drop",
       "rate": "1/2,304",
       "sources": [
-        "The Leviathan"
+        "The Leviathan (Normal)"
       ]
     },
     {
@@ -20288,7 +20320,7 @@
       "kind": "drop",
       "rate": "1/3,264",
       "sources": [
-        "Vardorvis"
+        "Vardorvis (Normal)"
       ]
     }
   ],
@@ -20296,9 +20328,41 @@
     {
       "approx": false,
       "kind": "drop",
+      "rate": "3/1,536",
+      "sources": [
+        "The Whisperer (Awakened)"
+      ]
+    },
+    {
+      "approx": false,
+      "kind": "drop",
+      "rate": "3/2,160",
+      "sources": [
+        "Duke Sucellus (Awakened)"
+      ]
+    },
+    {
+      "approx": false,
+      "kind": "drop",
+      "rate": "3/2,304",
+      "sources": [
+        "The Leviathan (Awakened)"
+      ]
+    },
+    {
+      "approx": false,
+      "kind": "drop",
+      "rate": "3/3,264",
+      "sources": [
+        "Vardorvis (Awakened)"
+      ]
+    },
+    {
+      "approx": false,
+      "kind": "drop",
       "rate": "1/1,536",
       "sources": [
-        "The Whisperer"
+        "The Whisperer (Normal)"
       ]
     },
     {
@@ -20306,7 +20370,7 @@
       "kind": "drop",
       "rate": "1/2,160",
       "sources": [
-        "Duke Sucellus"
+        "Duke Sucellus (Normal)"
       ]
     },
     {
@@ -20314,7 +20378,7 @@
       "kind": "drop",
       "rate": "1/2,304",
       "sources": [
-        "The Leviathan"
+        "The Leviathan (Normal)"
       ]
     },
     {
@@ -20322,7 +20386,7 @@
       "kind": "drop",
       "rate": "1/3,264",
       "sources": [
-        "Vardorvis"
+        "Vardorvis (Normal)"
       ]
     }
   ],
@@ -20330,9 +20394,41 @@
     {
       "approx": false,
       "kind": "drop",
+      "rate": "3/1,536",
+      "sources": [
+        "The Whisperer (Awakened)"
+      ]
+    },
+    {
+      "approx": false,
+      "kind": "drop",
+      "rate": "3/2,160",
+      "sources": [
+        "Duke Sucellus (Awakened)"
+      ]
+    },
+    {
+      "approx": false,
+      "kind": "drop",
+      "rate": "3/2,304",
+      "sources": [
+        "The Leviathan (Awakened)"
+      ]
+    },
+    {
+      "approx": false,
+      "kind": "drop",
+      "rate": "3/3,264",
+      "sources": [
+        "Vardorvis (Awakened)"
+      ]
+    },
+    {
+      "approx": false,
+      "kind": "drop",
       "rate": "1/1,536",
       "sources": [
-        "The Whisperer"
+        "The Whisperer (Normal)"
       ]
     },
     {
@@ -20340,7 +20436,7 @@
       "kind": "drop",
       "rate": "1/2,160",
       "sources": [
-        "Duke Sucellus"
+        "Duke Sucellus (Normal)"
       ]
     },
     {
@@ -20348,7 +20444,7 @@
       "kind": "drop",
       "rate": "1/2,304",
       "sources": [
-        "The Leviathan"
+        "The Leviathan (Normal)"
       ]
     },
     {
@@ -20356,7 +20452,7 @@
       "kind": "drop",
       "rate": "1/3,264",
       "sources": [
-        "Vardorvis"
+        "Vardorvis (Normal)"
       ]
     }
   ],
@@ -21386,9 +21482,41 @@
     {
       "approx": false,
       "kind": "drop",
+      "rate": "9/512",
+      "sources": [
+        "The Whisperer (Awakened)"
+      ]
+    },
+    {
+      "approx": false,
+      "kind": "drop",
+      "rate": "9/720",
+      "sources": [
+        "Duke Sucellus (Awakened)"
+      ]
+    },
+    {
+      "approx": false,
+      "kind": "drop",
+      "rate": "9/768",
+      "sources": [
+        "The Leviathan (Awakened)"
+      ]
+    },
+    {
+      "approx": false,
+      "kind": "drop",
+      "rate": "9/1,088",
+      "sources": [
+        "Vardorvis (Awakened)"
+      ]
+    },
+    {
+      "approx": false,
+      "kind": "drop",
       "rate": "3/512",
       "sources": [
-        "The Whisperer"
+        "The Whisperer (Normal)"
       ]
     },
     {
@@ -21396,7 +21524,7 @@
       "kind": "drop",
       "rate": "3/720",
       "sources": [
-        "Duke Sucellus"
+        "Duke Sucellus (Normal)"
       ]
     },
     {
@@ -21404,7 +21532,7 @@
       "kind": "drop",
       "rate": "3/768",
       "sources": [
-        "The Leviathan"
+        "The Leviathan (Normal)"
       ]
     },
     {
@@ -21412,7 +21540,7 @@
       "kind": "drop",
       "rate": "3/1,088",
       "sources": [
-        "Vardorvis"
+        "Vardorvis (Normal)"
       ]
     },
     {
@@ -21428,9 +21556,17 @@
     {
       "approx": false,
       "kind": "drop",
+      "rate": "3/512",
+      "sources": [
+        "The Whisperer (Awakened)"
+      ]
+    },
+    {
+      "approx": false,
+      "kind": "drop",
       "rate": "1/512",
       "sources": [
-        "The Whisperer"
+        "The Whisperer (Normal)"
       ]
     }
   ],
@@ -21438,9 +21574,17 @@
     {
       "approx": false,
       "kind": "drop",
+      "rate": "3/720",
+      "sources": [
+        "Duke Sucellus (Awakened)"
+      ]
+    },
+    {
+      "approx": false,
+      "kind": "drop",
       "rate": "1/720",
       "sources": [
-        "Duke Sucellus"
+        "Duke Sucellus (Normal)"
       ]
     }
   ],
@@ -21448,9 +21592,17 @@
     {
       "approx": false,
       "kind": "drop",
+      "rate": "3/768",
+      "sources": [
+        "The Leviathan (Awakened)"
+      ]
+    },
+    {
+      "approx": false,
+      "kind": "drop",
       "rate": "1/768",
       "sources": [
-        "The Leviathan"
+        "The Leviathan (Normal)"
       ]
     }
   ],
@@ -21458,9 +21610,17 @@
     {
       "approx": false,
       "kind": "drop",
+      "rate": "3/1,088",
+      "sources": [
+        "Vardorvis (Awakened)"
+      ]
+    },
+    {
+      "approx": false,
+      "kind": "drop",
       "rate": "1/1,088",
       "sources": [
-        "Vardorvis"
+        "Vardorvis (Normal)"
       ]
     }
   ],
@@ -21468,9 +21628,17 @@
     {
       "approx": false,
       "kind": "drop",
+      "rate": "3/1,088",
+      "sources": [
+        "Vardorvis (Awakened)"
+      ]
+    },
+    {
+      "approx": false,
+      "kind": "drop",
       "rate": "1/1,088",
       "sources": [
-        "Vardorvis"
+        "Vardorvis (Normal)"
       ]
     }
   ],
@@ -21478,9 +21646,17 @@
     {
       "approx": false,
       "kind": "drop",
+      "rate": "3/720",
+      "sources": [
+        "Duke Sucellus (Awakened)"
+      ]
+    },
+    {
+      "approx": false,
+      "kind": "drop",
       "rate": "1/720",
       "sources": [
-        "Duke Sucellus"
+        "Duke Sucellus (Normal)"
       ]
     }
   ],
@@ -21488,9 +21664,17 @@
     {
       "approx": false,
       "kind": "drop",
+      "rate": "3/512",
+      "sources": [
+        "The Whisperer (Awakened)"
+      ]
+    },
+    {
+      "approx": false,
+      "kind": "drop",
       "rate": "1/512",
       "sources": [
-        "The Whisperer"
+        "The Whisperer (Normal)"
       ]
     }
   ],
@@ -21498,9 +21682,17 @@
     {
       "approx": false,
       "kind": "drop",
+      "rate": "3/768",
+      "sources": [
+        "The Leviathan (Awakened)"
+      ]
+    },
+    {
+      "approx": false,
+      "kind": "drop",
       "rate": "1/768",
       "sources": [
-        "The Leviathan"
+        "The Leviathan (Normal)"
       ]
     }
   ],
